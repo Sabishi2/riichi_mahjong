@@ -1,0 +1,186 @@
+YAKU ID TO NAME TABLE
+0:  Riichi
+1:  All Simples
+2:  Fully Concealed Hand
+3:  Seat Wind
+4:  Prevalent Wind
+5:  Dragons
+6:  Pinfu
+7:  Pure Double Sequence
+8:  Robbing a Kan
+9:  After a Kan
+10:  Under the Sea
+11:  Under the River
+12:  Ippatsu
+13:  Dora
+14:  Red Five
+15:  Double Riichi
+16:  Triple Triplets
+17:  Three Quads
+18:  All triplets
+19:  Three Concealed Triplets
+20:  Little Three Dragons
+21:  All Terminals and Honors
+22:  Seven Pairs
+23:  Half Outside Hand
+24:  Pure Straight
+25:  Mixed Triple Sequence
+26:  Twice Pure Double Sequence
+27:  Fully Outside Hand
+28:  Half Flush
+29:  Full Flush
+30:  Mangan at Draw
+31:  Blessing of Heaven
+32:  Blessing of Earth
+33:  Big Three Dragons
+34:  Four Concealed Triplets
+35:  All Honors
+36:  All Green
+37:  All Terminals
+38:  Thirteen Orphans
+39:  Four Little Winds
+40:  Four Quads
+41:  Nine Gates
+42:  Single-wait Four Concealed Triplets
+43:  Thirteen-wait Thirteen Orphans
+44:  True Nine Gates
+45:  Four Big Winds
+
+
+ID TO TILE TABLE
+0:  bamboo 1
+1:  bamboo 1
+2:  bamboo 1
+3:  bamboo 1
+4:  bamboo 2
+5:  bamboo 2
+6:  bamboo 2
+7:  bamboo 2
+8:  bamboo 3
+9:  bamboo 3
+10:  bamboo 3
+11:  bamboo 3
+12:  bamboo 4
+13:  bamboo 4
+14:  bamboo 4
+15:  bamboo 4
+16:  bamboo 5
+17:  bamboo 5
+18:  bamboo 5
+19:  bamboo 5
+20:  bamboo 6
+21:  bamboo 6
+22:  bamboo 6
+23:  bamboo 6
+24:  bamboo 7
+25:  bamboo 7
+26:  bamboo 7
+27:  bamboo 7
+28:  bamboo 8
+29:  bamboo 8
+30:  bamboo 8
+31:  bamboo 8
+32:  bamboo 9
+33:  bamboo 9
+34:  bamboo 9
+35:  bamboo 9
+36:  a_bead 1
+37:  a_bead 1
+38:  a_bead 1
+39:  a_bead 1
+40:  a_bead 2
+41:  a_bead 2
+42:  a_bead 2
+43:  a_bead 2
+44:  a_bead 3
+45:  a_bead 3
+46:  a_bead 3
+47:  a_bead 3
+48:  a_bead 4
+49:  a_bead 4
+50:  a_bead 4
+51:  a_bead 4
+52:  a_bead 5
+53:  a_bead 5
+54:  a_bead 5
+55:  a_bead 5
+56:  a_bead 6
+57:  a_bead 6
+58:  a_bead 6
+59:  a_bead 6
+60:  a_bead 7
+61:  a_bead 7
+62:  a_bead 7
+63:  a_bead 7
+64:  a_bead 8
+65:  a_bead 8
+66:  a_bead 8
+67:  a_bead 8
+68:  a_bead 9
+69:  a_bead 9
+70:  a_bead 9
+71:  a_bead 9
+72:  letter 1
+73:  letter 1
+74:  letter 1
+75:  letter 1
+76:  letter 2
+77:  letter 2
+78:  letter 2
+79:  letter 2
+80:  letter 3
+81:  letter 3
+82:  letter 3
+83:  letter 3
+84:  letter 4
+85:  letter 4
+86:  letter 4
+87:  letter 4
+88:  letter 5
+89:  letter 5
+90:  letter 5
+91:  letter 5
+92:  letter 6
+93:  letter 6
+94:  letter 6
+95:  letter 6
+96:  letter 7
+97:  letter 7
+98:  letter 7
+99:  letter 7
+100:  letter 8
+101:  letter 8
+102:  letter 8
+103:  letter 8
+104:  letter 9
+105:  letter 9
+106:  letter 9
+107:  letter 9
+108:  wind east
+109:  wind east
+110:  wind east
+111:  wind east
+112:  wind south
+113:  wind south
+114:  wind south
+115:  wind south
+116:  wind west
+117:  wind west
+118:  wind west
+119:  wind west
+120:  wind north
+121:  wind north
+122:  wind north
+123:  wind north
+124:  dragon W_D
+125:  dragon W_D
+126:  dragon W_D
+127:  dragon W_D
+128:  dragon G_D
+129:  dragon G_D
+130:  dragon G_D
+131:  dragon G_D
+132:  dragon R_D
+133:  dragon R_D
+134:  dragon R_D
+135:  dragon R_D
