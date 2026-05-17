@@ -12,6 +12,7 @@ class Round:
         self.uradora = []
         self.revealed_dora = []
         self.revealed_uradora = [] #This name is stupid lol
+        self.dead_wall = []
 
     def get_round_info(self):
         info = {
@@ -57,6 +58,8 @@ class Round:
     def get_deck(self):
         return self.round_deck
 
+    # To be clear these aren't the dora tiles
+    # They're the ones in the wall you know
     def set_dora_and_uradora(self):
         self.dora = self.round_deck[0:5]
         self.revealed_dora = self.dora[0]
@@ -65,6 +68,10 @@ class Round:
         self.revealed_uradora = self.uradora[0]
         
         self.round_deck = self.round_deck[10:]
+
+    def set_dead_wall(self):
+        self.dead_wall = self.round_deck[0:4]
+        self.round_deck = self.round_deck[4:]
 
     def get_dora_and_uradora(self, uradora=False):
         return (self.dora, self.uradora) if uradora else self.dora

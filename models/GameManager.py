@@ -37,8 +37,6 @@ class GameManager:
             print(f"{tile.suit} -> {str(tile.name)} ({tile.id})")
         print(len(deck))  
 
-    def set_dora_and_uradora(self):
-        self.round.set_dora_and_uradora()
     
     def swap_rounds(self):
         self.roundNum += 1
@@ -46,7 +44,8 @@ class GameManager:
         self.round_init()
 
     def round_init(self):
-        self.set_dora_and_uradora()
+        self.round.set_dora_and_uradora()
+        self.round.set_dead_wall()
         self.distribute_tiles_start()
         self.round_cycle()
 
